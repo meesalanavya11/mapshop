@@ -14,7 +14,7 @@ struct ContentView: View {
                 .frame(height:350)
             imageView()
                 .offset(y:-140)
-            
+         
         }
         VStack{
             Text("Apple Lab")
